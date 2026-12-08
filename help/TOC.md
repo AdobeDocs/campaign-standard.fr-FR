@@ -6,12 +6,10 @@ title: Guide de Campaign Standard
 breadcrumb-title: Documentation de Campaign Standard
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Documentation d’Adobe Campaign Standard {#using}
 
 + [Documentation de Campaign Standard](campaign-standard-home.md)
@@ -27,7 +25,7 @@ ht-degree: 100%
     + {hide-from-toc}[2019](rn/using/release-notes-2019.md)
     + {hide-from-toc}[2018](rn/using/release-notes-2018.md)
     + {hide-from-toc}[2017](rn/using/release-notes-2017.md)
-  + [Calendrier des versions](rn/using/release-planning.md)
+  + [Planification des versions](rn/using/release-planning.md)
   + [Fonctionnalités obsolètes](rn/using/deprecated-features.md)
   + {hide-from-toc}[Problème de signature des URL trackées](rn/using/tracked-urls.md)
   + {hide-from-toc}[Dernières mises à jour de la documentation](rn/using/documentation-updates.md)
@@ -67,7 +65,7 @@ ht-degree: 100%
     + [À propos des abonnements](audiences/using/about-subscriptions.md)
     + [Créer un service](audiences/using/creating-a-service.md)
     + [Promouvoir un service](audiences/using/promoting-a-service.md)
-    + [Contrôler les abonnements](audiences/using/monitoring-subscriptions.md)
+    + [Surveiller les abonnements](audiences/using/monitoring-subscriptions.md)
     + [Confirmation d&#39;un abonnement à un service](audiences/using/confirming-subscription-to-a-service.md)
   + Comprendre les processus d’inscription et de désinscription {#understanding-opt-in-and-opt-out-processes}
     + [À propos des processus d&#39;opt-in et d&#39;opt-out dans Campaign](audiences/using/about-opt-in-and-opt-out-in-campaign.md)
@@ -88,7 +86,7 @@ ht-degree: 100%
     + [Créer du contenu personnalisé](sending/using/design-and-personalize.md)
     + [Définition de lʼaudience appropriée](sending/using/define-the-right-audience.md)
     + [Vérification avant envoi](sending/using/check-before-sending.md)
-    + [Tracker et suivre vos diffusions](sending/using/track-and-monitor.md)
+    + [Tracker et surveiller vos diffusions](sending/using/track-and-monitor.md)
   + Canal Email {#email-messages}
     + [À propos des e-mails](channels/using/about-emails.md)
     + [Créer un e-mail](channels/using/creating-an-email.md)
@@ -180,8 +178,8 @@ ht-degree: 100%
     + [Confirmer l&#39;envoi](sending/using/confirming-the-send.md)
     + [Tracker les messages](sending/using/tracking-messages.md)
     + [Archivage avec e-mail Cci](sending/using/archiving.md)
-  + Contrôler les messages {#monitoring-messages}
-    + [Contrôler une diffusion](sending/using/monitoring-a-delivery.md)
+  + Surveiller les messages {#monitoring-messages}
+    + [Surveiller une diffusion](sending/using/monitoring-a-delivery.md)
     + [Recevoir des alertes en cas d&#39;échec](sending/using/receiving-alerts-when-failures-happen.md)
     + [Comprendre les échecs de diffusion](sending/using/understanding-delivery-failures.md)
     + [Comprendre la gestion des quarantaines](sending/using/understanding-quarantine-management.md)
@@ -295,7 +293,7 @@ ht-degree: 100%
     + [Vue d&#39;ensemble](automating/using/calling-a-workflow-with-external-parameters.md)
     + [Déclarer les paramètres dans l&#39;activité Signal externe](automating/using/declaring-parameters-external-signal.md)
     + [Définir les paramètres lors de l&#39;appel du workflow](automating/using/defining-parameters-calling-workflow.md)
-    + [Suivi des variables d&#39;événements](automating/using/monitoring-events-variables.md)
+    + [Surveillance des variables d&#39;événements](automating/using/monitoring-events-variables.md)
     + [Personnaliser le workflow avec des paramètres externes](automating/using/customizing-workflow-external-parameters.md)
     + [Cas d’utilisation](automating/using/use-case-calling-workflow.md)
   + Activités de ciblage {#targeting-activities}
@@ -387,7 +385,7 @@ ht-degree: 100%
   + Ressources personnalisées {#about-custom-resources}
     + [Notions de modèle de données](developing/using/data-model-concepts.md)
     + [Statuts des ressources](developing/using/resource-statuses.md)
-    + [Contrôle des modifications du modèle de données](developing/using/monitoring-data-model-changes.md)
+    + [des modifications du modèle de données](developing/using/monitoring-data-model-changes.md)
     + [Bonnes pratiques relatives au modèle de données](developing/using/data-model-best-practices.md)
   + Ajouter ou étendre une ressource {#adding-or-extending-a-resource}
     + [Principales étapes pour ajouter une ressource](developing/using/key-steps-to-add-a-resource.md)
@@ -493,7 +491,7 @@ ht-degree: 100%
   + [Interaction avec l&#39;historique marketing](api/using/interacting-with-marketing-history.md)
   + Gestion de la confidentialité {#privacy-management}
     + [Création d&#39;une demande d&#39;accès à des informations personnelles](api/using/creating-a-privacy-request.md)
-    + [Suivi d&#39;une demande d&#39;accès à des informations personnelles](api/using/monitoring-a-privacy-request.md)
+    + [Surveillance d&#39;une demande d&#39;accès à des informations personnelles](api/using/monitoring-a-privacy-request.md)
     + [Récupération de fichiers de données de confidentialité](api/using/retrieving-privacy-data-files.md)
     + [Gestion du droit d&#39;opposition du CCPA](api/using/managing-ccpa-opt-out.md)
   + [Gestion des messages transactionnels](api/using/managing-transactional-messages.md)
