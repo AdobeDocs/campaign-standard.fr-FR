@@ -31,7 +31,7 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '67'
 ht-degree: 100%
 ---
@@ -41,7 +41,7 @@ Le rapport **[!UICONTROL Ouvertures]** permet d&#39;identifier les diffusions qu
 
 ![](assets/delivery_reports_opens.png)
 
-Quatre tableaux et graphiques offrent une répartition du nombre total de destinataires ayant ouvert un email, en fonction de leur :
+Quatre tableaux et graphiques offrent uneventilation du nombre total de destinataires ayant ouvert un email, en fonction de leur :
 
 * Navigateur
 * Appareil
