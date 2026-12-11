@@ -45,7 +45,7 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '7898'
 ht-degree: 100%
 ---
@@ -195,7 +195,7 @@ ht-degree: 100%
   </tr> 
   <tr> 
    <td> Rapport sur le segment de workflow<br /> </td> 
-   <td> <p>Cette fonctionnalité permet aux spécialistes marketing de répartir les performances de diffusion par code segment. Lorsque vous créez un workflow et que vous utilisez une activité de segmentation pour affecter des segments à la population de la diffusion, ces derniers peuvent maintenant être intégrés dans la même diffusion. Vous pouvez ainsi afficher les statistiques d’ouverture/clic selon plusieurs segments au sein d’une seule diffusion.</p><p>Pour plus d’informations, consultez la <a href="../../reporting/using/creating-a-report-workflow-segment.md">documentation détaillée</a> et la <a href="https://experienceleague.adobe.com/docs/campaign-learn/campaign-standard-tutorials/reporting/report-on-workflow-segments.html?lang=fr">vidéo de procédure</a>.</p></td>
+   <td> <p>Cette fonctionnalité permet aux spécialistes marketing de ventiler les performances de diffusion par code segment. Lorsque vous créez un workflow et que vous utilisez une activité de segmentation pour affecter des segments à la population de la diffusion, ces derniers peuvent maintenant être intégrés dans la même diffusion. Vous pouvez ainsi afficher les statistiques d’ouverture/clic selon plusieurs segments au sein d’une seule diffusion.</p><p>Pour plus d’informations, consultez la <a href="../../reporting/using/creating-a-report-workflow-segment.md">documentation détaillée</a> et la <a href="https://experienceleague.adobe.com/docs/campaign-learn/campaign-standard-tutorials/reporting/report-on-workflow-segments.html?lang=fr">vidéo de procédure</a>.</p></td>
   </tr> 
  </tbody> 
 </table>
