@@ -36,7 +36,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: bb37e2bfbc52de1b0cc03f0f8e03985caff5e5b0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1867'
 ht-degree: 100%
 ---
@@ -93,7 +93,7 @@ Pour un compte externe SFTP, indiquez les informations suivantes :
 
 Lors de la gestion de fichiers et de données à des fins d’ETL, ces fichiers sont stockés sur un serveur SFTP hébergé, fourni par Adobe. Ce SFTP est conçu en tant qu’espace de stockage temporaire sur lequel vous pouvez contrôler la conservation et la suppression des fichiers.
 
-Lorsqu’il n’est pas correctement utilisé ou su, cet espace peut rapidement remplir l’espace physique disponible sur le serveur et entraîner de graves problèmes. Cela peut entraîner une perte ou une corruption de données sur votre plateforme.
+Lorsqu’il n’est pas correctement utilisé ou surveillé, cet espace peut rapidement remplir l’espace physique disponible sur le serveur et entraîner de graves problèmes. Cela peut entraîner une perte ou une corruption de données sur votre plateforme.
 
 Pour éviter ces problèmes, Adobe recommande de suivre les bonnes pratiques suivantes :
 
