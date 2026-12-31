@@ -211,14 +211,14 @@ ht-degree: 100%
 * Correction d’un problème qui se produisait lorsque le bloc de contenu URL de la page miroir était inséré dans un contenu d’email. (CAMP-34779)
 * Correction d’un problème qui se produisait lors de l’utilisation du code JPSP dans un email, rendant difficile l’édition du contenu. (CAMP-34574)
 * Correction d’un problème en raison duquel les images étaient tronquées dans la partie supérieure en cas d’ajout d’un lien hypertexte sur celles-ci. (CAMP-34382)
-* Correction d&#39;un problème d&#39;affichage lors de l&#39;utilisation du concepteur d’e-mail avec Firefox. (CAMP-34364)
+* Correction d’un problème d’affichage lors de l’utilisation du concepteur d’e-mail avec Firefox. (CAMP-34364)
 * Correction de plusieurs problèmes liés au mode Avancé qui se produisaient lors de la définition du contenu dynamique d’un email. (CAMP-34351, CAMP-34333, CAMP-34331)
 * Correction de plusieurs problèmes liés à l’éditeur de règles de contenu dynamique (CAMP-34304, CAMP-34303).
-* Correction d&#39;un problème qui empêchait l&#39;affichage du champ Lien dans le volet Paramètres du concepteur d’e-mail (CAMP-33749).
+* Correction d’un problème qui empêchait l’affichage du champ Lien dans le volet Paramètres du concepteur d’e-mail (CAMP-33749).
 * Correction d’un problème lié à l’icône YouTube qui était surdimensionnée dans les emails envoyés. (CAMP-33726)
 * Correction d’un problème de sécurité qui permettait d’éditer le contenu de la page miroir. (CAMP-33691)
 * Correction d’un problème qui endommageait la sortie HTML lors de l’utilisation du symbole supérieur à dans du contenu dynamique. (CAMP-33688)
-* Correction d&#39;un problème qui se produisait lors de l&#39;utilisation de l&#39;option Annuler pendant l&#39;édition de texte dans le concepteur d’e-mail. (CAMP-32565)
+* Correction d’un problème qui se produisait lors de l’utilisation de l’option Annuler pendant la modification de texte dans le concepteur d’e-mail. (CAMP-32565)
 * Correction d’un problème qui créait des balises supplémentaires lors de l’annulation de styles au lieu de les supprimer. (CAMP-32359)
 * Vous pouvez maintenant définir si chaque composant utilisé dans un email s’affichera uniquement sur les postes de travail ou sur les appareils mobiles.
 * Vous pouvez désormais définir la largeur et la hauteur d’un composant de contenu Social.
@@ -363,15 +363,15 @@ Mise en place d’une série d’améliorations et de correctifs afin d’optimi
 * Correction d’un problème qui créait des espaces inutiles lors de l’utilisation d’éléments incorporés dans l’interface du concepteur d’e-mail. (CAMP-32163)
 * Correction d’un problème qui supprimait certains attributs de balise HTML supplémentaires ajoutés par l’utilisateur après avoir enregistré le contenu d’un email dans le concepteur d’e-mail. (CAMP-32162)
 * Correction d’un problème qui affichait une balise Microsoft Office en mode HTML du concepteur d’e-mail, même après sa suppression. (CAMP-32141)
-* Si vous avez créé un email à l’aide d’une version antérieure du concepteur d’e-mail, une fenêtre pop-up s’ouvre maintenant lors de l’ouverture du contenu de cet e-mail pour inviter l’utilisateur à effectuer une mise à jour vers la version la plus récente. (CAMP-31529)
-* Correction d’un problème qui déformait les images d’un email créé avec le concepteur d’e-mail lorsqu’il était diffusé à certains clients de messagerie. (CAMP-31407)
+* Si vous avez créé un e-mail à l’aide d’une version antérieure du concepteur d’e-mail, une fenêtre pop-up s’ouvre maintenant lors de l’ouverture du contenu de cet e-mail pour inviter l’utilisateur à effectuer une mise à jour vers la version la plus récente. (CAMP-31529)
+* Correction d’un problème qui déformait les images d’un e-mail créé avec le concepteur d’e-mail lorsqu’il était diffusé à certains clients de messagerie. (CAMP-31407)
 * Correction d’un problème qui empêchait l’affichage correct de certains éléments (listes ou boutons, par exemple) en mode texte brut lorsqu’ils avaient été créés en mode HTML. (CAMP-32582, CAMP-32542)
 * Correction d’un problème qui empêchait l’affichage de plus de 50 entités organisationnelles dans un modèle de contenu ou des propriétés de fragment. (CAMP-32932)
-* Correction d’un problème lié à la couleur d’arrière-plan de la fenêtre d’affichage lors de la réception dans Outlook d’un email créé avec le concepteur d’e-mail. (CAMP-31402)
-* Correction d’un problème qui empêchait les contenus d’email créés avec le concepteur d’e-mail d’être réactifs lorsqu’ils étaient ouverts dans Outlook. (CAMP-31400)
+* Correction d’un problème lié à la couleur d’arrière-plan de la fenêtre d’affichage lors de la réception dans Outlook d’un e-mail créé avec le concepteur d’e-mail. (CAMP-31402)
+* Correction d’un problème qui empêchait les contenus d’e-mail créés avec le concepteur d’e-mail d’être réactifs lorsqu’ils étaient ouverts dans Outlook. (CAMP-31400)
 * Correction d’un problème qui empêchait le contenu dynamique de fonctionner correctement lorsqu’il était utilisé dans l’objet d’un email. (CAMP-32837)
 * Correction d’un problème lié aux objets des emails qui n’étaient pas correctement placés dans une séquence d’échappement.
-* Correction d&#39;un problème qui empêchait le chargement de fragments dans la palette de gauche du concepteur d’e-mail.
+* Correction d’un problème qui empêchait le chargement de fragments dans la palette de gauche du concepteur d’e-mail.
 * Correction d’un problème qui empêchait l’affichage des fragments créés lors de l’édition du contenu d’email dans la palette de gauche du concepteur d’e-mail au moment de l’actualisation de la liste des fragments.
 * Correction de plusieurs problèmes qui se produisaient lors de l’utilisation de contenu dynamique dans un email.
 * Correction d’un problème lié au sélecteur de couleurs qui se produisait lors de la définition d’une couleur à l’aide de valeurs RVB.
@@ -607,11 +607,11 @@ Pour optimiser le fonctionnement et les performances, plusieurs améliorations o
 * Correction d&#39;un problème qui entraînait la suppression de la version HTML du contenu de l&#39;email après avoir édité la version en texte brut d&#39;un message et interrompu la synchronisation HTML dans le concepteur d’e-mail. (CAMP-28507)
 * Correction d&#39;un problème qui empêchait l&#39;ouverture de l&#39;interface du concepteur d’e-mail lors de l&#39;utilisation d&#39;Internet Explorer 11. (CAMP-28273)
 * Correction d’un problème qui déformait le rendu des paramètres de style Microsoft Outlook appliqués aux boutons avec le concepteur d’e-mail.
-* Correction d’un problème lié au concepteur d’e-mail qui rendait éditable l’URL d’un fragment de contenu utilisé dans un email, ce qui n’était pas prévu, le fragment étant verrouillé par défaut.
+* Correction d’un problème lié au concepteur d’e-mail qui rendait modifiable l’URL d’un fragment de contenu utilisé dans un e-mail, ce qui n’était pas prévu, le fragment étant verrouillé par défaut.
 * Correction d’un problème qui empêchait l’affichage du composant diviseur du concepteur d’e-mail dans Microsoft Office.
 * Correction d’un problème qui entraînait le gel des pages de certains navigateurs Internet lors de l’affichage d’un contenu synchronisé à partir d’AEM à l’aide de l’ancien éditeur de contenu d’email. (CAMP-29068)
 * Correction d’une erreur qui se produisait lors d’un clic sur une image dans un email lorsque l’ancien éditeur de contenu d’email était utilisé. (CAMP-30424)
-* Correction d&#39;un problème qui empêchait l&#39;affichage des fragments nouvellement créés lors de l&#39;édition d&#39;un email dans le concepteur d’e-mail. (CAMP-29928)
+* Correction d’un problème qui empêchait l’affichage des fragments nouvellement créés lors de l’édition d’un e-mail dans le concepteur d’e-mail. (CAMP-29928)
 * Correction d’un problème qui empêchait l’affichage correct du texte des boutons dans les emails créés avec le concepteur d’e-mail et reçus à l’aide du client webmail Outlook.
 * Il est maintenant possible de créer des messages transactionnels de profil à l&#39;aide du concepteur d’e-mail. (CAMP-28900)
 * Correction d’une erreur dans le concepteur d’e-mail qui rendait le contenu éditable lors de la récupération automatique du contenu d’une URL au moment de la préparation, alors qu’il devait être verrouillé.
